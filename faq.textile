@@ -1,10 +1,4 @@
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN" "http://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd">
-<html xmlns="http://www.w3.org/1999/xhtml">
 <head>
-    <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
-    <title>FAQ - Kindle's Ear</title>
-    <meta name="description" content="KindleEar is a service for Amazon Kindle owners that lets you aggregate feeds you chosen and have them delivered to your Kindle in a convenient, easy-to-navigate format." />
-    <link rel="stylesheet" href="base.css" type="text/css" charset="utf-8"/>
     <style type="text/css">
     h2{
       font-size:1.2em;
@@ -18,6 +12,7 @@
     </style>
 </head>
 <body>
+<h1>FAQ - Kindle's Ear</h1>
     <div id="header">  
         <h1><a href="/">KindleEar</a></h1>
         <div class="clear"></div>
